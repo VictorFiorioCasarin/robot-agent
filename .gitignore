@@ -1,0 +1,13 @@
+# Cache do Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Artefatos de build do ROS 2 (colcon)
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+
+# Banco vetorial gerado localmente pelo ChromaDB
+Classifier_XML/vector_db/

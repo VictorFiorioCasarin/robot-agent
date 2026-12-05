@@ -139,7 +139,7 @@ def classify_sentence_semantic(sentence: str) -> str:
     system_prompt_with_sentence = CLASSIFIER_PROMPT + f"\nSentence: {sentence}\nOutput:"
     try:
         response = requests.post(
-            "http://localhost:11434/api/generate",
+            "http://ollama:11434", # "http://localhost:11434/api/generate" se rodar direto no linux
             json={
                 "model": "gemma3:4b",
                 "prompt": system_prompt_with_sentence,

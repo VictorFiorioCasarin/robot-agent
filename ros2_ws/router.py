@@ -14,10 +14,10 @@ from src.robot_agent.robot_tools import robot_tools
 from rag_pipeline import get_context, search_with_filter
 
 # Configurar a LLM para o router
-router_llm = ChatOllama(model="gemma3:4b", temperature=0.3)
+router_llm = ChatOllama(model="gemma3:4b", num_ctx=16384, temperature=0.3)
 
 # Configurar a LLM para comandos (igual ao main_robot_agent)
-command_llm = ChatOllama(model="gemma3:4b", temperature=0.1)
+command_llm = ChatOllama(model="gemma3:4b", num_ctx=16384, temperature=0.1)
 
 # Carregar o prompt do agente de comando
 with open('Prompts/main_prompt.yaml', 'r') as file:

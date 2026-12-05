@@ -17,7 +17,7 @@ def clean_llm_output(text: str) -> str:
     return cleaned.strip()
 
 # 1. Configurar a LLM Principal (Gemma3B via Ollama)
-main_llm = ChatOllama(model="gemma3:4b", temperature=0.1)
+main_llm = ChatOllama(model="gemma3:4b", num_ctx=16384, temperature=0.1)
 
 # 2. Carregar o Prompt do Agente a partir do arquivo YAML
 with open('Prompts/main_prompt.yaml', 'r') as file:
