@@ -94,7 +94,7 @@ def load_existing_vectorstore():
     """
     Carrega um vector store existente se disponível
     """
-    chroma_db_path = "../Classifier_XML/vector_db"
+    chroma_db_path = "../chroma_db"
     
     if os.path.exists(chroma_db_path):
         try:
