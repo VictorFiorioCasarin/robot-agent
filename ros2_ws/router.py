@@ -6,7 +6,7 @@ import json
 import re
 
 # Importar ferramentas e funções necessárias
-from main_robot_agent import clean_llm_output
+from utils import clean_llm_output
 from conversation_agent import process_conversation
 from src.robot_agent.robot_tools import robot_tools
 

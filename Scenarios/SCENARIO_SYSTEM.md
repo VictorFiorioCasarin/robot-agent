@@ -67,7 +67,7 @@ Agente LLM memoriza: Ana está na kitchen
 
 ## Próximos Passos
 
-- [ ] Adicionar suporte para objetos com peso (Deus Ex Machina)
+- [X] Adicionar suporte para objetos com peso (Deus Ex Machina)
 - [ ] Suporte para áreas restritas/portas trancadas
 - [ ] Cenário dinâmico (objetos podem se mover quando o robô os pega)
 - [ ] Múltiplos cenários para testes variados
